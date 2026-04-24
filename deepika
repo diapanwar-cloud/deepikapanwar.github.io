@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Your Name | Portfolio</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: #f4f4f4;
+        }
+        header {
+            background: #333;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        section {
+            padding: 20px;
+            margin: 10px;
+            background: white;
+            border-radius: 8px;
+        }
+        h2 {
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Your Name</h1>
+    <p>Aspiring Data Analyst / Mathematics Student</p>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <p>I am an MSc Mathematics student interested in data analysis and problem-solving.</p>
+</section>
+
+<section>
+    <h2>Skills</h2>
+    <ul>
+        <li>Python</li>
+        <li>Excel</li>
+        <li>Statistics</li>
+        <li>Real Analysis</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Projects</h2>
+    <p><strong>Student Performance Analysis</strong><br>
+    Analyzed student data using statistical methods.</p>
+</section>
+
+<section>
+    <h2>Contact</h2>
+    <p>Email: your@email.com</p>
+</section>
+
+</body>
+</html>
